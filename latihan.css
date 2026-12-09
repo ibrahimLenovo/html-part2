@@ -15,12 +15,12 @@ header {
 
 .form {
     background-color: #ffffff;
-    border-radius: 10px;
     display: flex;
     flex-direction: column;
     padding: 25px;
     max-width: 450px;
     margin: 0 auto;
+    direction: flex;
 }
 
 label {
@@ -31,11 +31,12 @@ label {
 }
 
 input {
-    padding: 10px;
+    padding: 15px;
     margin-bottom: 16px;
     border: 1px solid #ccc;
     border-radius: 6px;
     font-size: 14px;
+    width: 50%;
 }
 
 button {
